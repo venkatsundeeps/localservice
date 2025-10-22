@@ -5,8 +5,10 @@ export default function Hero() {
     <section id="home" className="bg-linear-to-r from-blue-50 to-white">
       <div className="max-w-7xl mx-auto px-4 py-20 text-center">
         <Image
-          src="https://res.cloudinary.com/drkquyjdt/image/upload/v1761149400/Blue_Business_Services_YouTube_Thumbnail_etpcqp.png"
-          alt="Business Services Hero"
+          height={100}
+          width={100}
+          src="https://res.cloudinary.com/drkquyjdt/image/upload/v1761150297/Blue_Yellow_Modern_Plumbing_Repair_Discount_Facebook_Ad_hrogw9.png"
+          alt="Plumbing Discount Hero"
           className="mx-auto w-full max-w-2xl rounded-lg shadow-lg mb-8 object-cover"
         />
         <h1 className="text-4xl sm:text-5xl font-extrabold text-gray-900">
